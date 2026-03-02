@@ -28,7 +28,7 @@ Image successfully saved to image02.jpg
 
 Project Structure:
 
-    ├── image02.png
+    ├── image02.jpg
     └── src src/com/yurii/pavlenko/
                             └── Solution.java
 
